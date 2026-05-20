@@ -25,3 +25,21 @@ replay_pid*
 
 # Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
 .kotlin/
+
+#MacOS
+.DS_Store
+./.DS_Store
+**/.DS_Store
+
+#Gradle
+.gradle/
+.idea/
+
+build.gradle.kts
+build/
+gradle.properties
+gradle/
+gradlew
+gradlew.bat
+local.properties
+settings.gradle.kts
